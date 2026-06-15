@@ -1,0 +1,45 @@
+local Scripts = {
+
+ {Name = "Event Error Log Remover", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/fixlarm/refs/heads/main/qwe"},
+
+ {Name = "Admin Panel V2", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/adminpanelthing/refs/heads/main/qwe"},
+
+ {Name = "KillSound", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/killsoundovrdev2/refs/heads/main/qwe"},
+
+ {Name = "Tidal Nuke Texture", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/nukepistolsfxovrdev4/refs/heads/main/qwe"},
+
+ {Name = "Nuke Tidal Wave SFX", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/nuketextureovrdev5/refs/heads/main/qwe"},
+
+ {Name = "StartUp", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/adminpanelintro/refs/heads/main/qe"},
+
+ {Name = "LogsAndInfo Button", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/logsandinfo/refs/heads/main/qwe"},
+
+ {Name = "Players&Rank Joined Logs", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/qweqewqweqwe/refs/heads/main/qwe"},
+
+ {Name = "TP Guns", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/teleportweaponsbutton/refs/heads/main/qwe"},
+ 
+ {Name = "1", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/qweqweqweqwerqw/refs/heads/main/qwe"},
+  
+ {Name = "2", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/qweqwe/refs/heads/main/qwe"},
+
+ {Name = "Sound Spammer", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/3455522w/refs/heads/main/qwe"},
+
+}
+
+
+
+-- Instantly run all scripts when executed
+
+for _, data in pairs(Scripts) do
+
+    task.spawn(function()
+
+        pcall(function()
+
+            loadstring(game:HttpGet(data.URL))()
+
+        end)
+
+    end)
+
+end
